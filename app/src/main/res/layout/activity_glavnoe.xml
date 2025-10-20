@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".GlavnoeActivity">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="4156dp"
+        android:layout_height="2620dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.492"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.52"
+        app:srcCompat="@drawable/main_bg" />
+
+    <TextView
+        android:id="@+id/categoris1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:text="КАТЕГОРИЯ"
+        android:textColor="#FFFFFF"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="16dp" />
+
+    <TextView
+        android:id="@+id/text_nick2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Главное"
+        android:textAppearance="@style/TextAppearance.AppCompat.Display2"
+        android:textColor="#FF0101"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="61dp" />
+
+    <ImageView
+        android:id="@+id/btn_glavnoe1"
+        android:layout_width="99dp"
+        android:layout_height="82dp"
+        app:srcCompat="@drawable/glavnoe_bg"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="647dp" />
+
+    <ImageView
+        android:id="@+id/btn_profil1"
+        android:layout_width="99dp"
+        android:layout_height="82dp"
+        app:srcCompat="@drawable/profil_bg"
+        tools:layout_editor_absoluteX="156dp"
+        tools:layout_editor_absoluteY="647dp" />
+
+    <ImageView
+        android:id="@+id/btn_favorit1"
+        android:layout_width="99dp"
+        android:layout_height="82dp"
+        app:srcCompat="@drawable/favorit_bg"
+        tools:layout_editor_absoluteX="280dp"
+        tools:layout_editor_absoluteY="647dp" />
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="114dp"
+        android:layout_height="117dp"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="122dp"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="114dp"
+        android:layout_height="117dp"
+        tools:layout_editor_absoluteX="148dp"
+        tools:layout_editor_absoluteY="122dp"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="114dp"
+        android:layout_height="117dp"
+        tools:layout_editor_absoluteX="281dp"
+        tools:layout_editor_absoluteY="122dp"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="114dp"
+        android:layout_height="117dp"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="251dp"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <ImageView
+        android:id="@+id/imageView6"
+        android:layout_width="114dp"
+        android:layout_height="117dp"
+        tools:layout_editor_absoluteX="148dp"
+        tools:layout_editor_absoluteY="251dp"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <ImageView
+        android:id="@+id/imageView7"
+        android:layout_width="114dp"
+        android:layout_height="117dp"
+        tools:layout_editor_absoluteX="280dp"
+        tools:layout_editor_absoluteY="251dp"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <ImageView
+        android:id="@+id/imageView8"
+        android:layout_width="114dp"
+        android:layout_height="117dp"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="380dp"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <ImageView
+        android:id="@+id/imageView9"
+        android:layout_width="114dp"
+        android:layout_height="117dp"
+        tools:layout_editor_absoluteX="148dp"
+        tools:layout_editor_absoluteY="380dp"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <ImageView
+        android:id="@+id/imageView10"
+        android:layout_width="114dp"
+        android:layout_height="117dp"
+        tools:layout_editor_absoluteX="280dp"
+        tools:layout_editor_absoluteY="380dp"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <ImageView
+        android:id="@+id/imageView11"
+        android:layout_width="114dp"
+        android:layout_height="117dp"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="509dp"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <ImageView
+        android:id="@+id/imageView12"
+        android:layout_width="114dp"
+        android:layout_height="117dp"
+        tools:layout_editor_absoluteX="148dp"
+        tools:layout_editor_absoluteY="509dp"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <ImageView
+        android:id="@+id/imageView13"
+        android:layout_width="114dp"
+        android:layout_height="117dp"
+        tools:layout_editor_absoluteX="281dp"
+        tools:layout_editor_absoluteY="509dp"
+        tools:srcCompat="@tools:sample/avatars" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

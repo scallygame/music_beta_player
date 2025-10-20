@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="4156dp"
+        android:layout_height="2620dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/main_bg" />
+
+    <ImageView
+        android:id="@+id/btn_glavnoe"
+        android:layout_width="99dp"
+        android:layout_height="82dp"
+        app:srcCompat="@drawable/glavnoe_bg"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="647dp" />
+
+    <ImageView
+        android:id="@+id/btn_profil"
+        android:layout_width="99dp"
+        android:layout_height="82dp"
+        app:srcCompat="@drawable/profil_bg"
+        tools:layout_editor_absoluteX="156dp"
+        tools:layout_editor_absoluteY="647dp" />
+
+    <ImageView
+        android:id="@+id/btn_favorit"
+        android:layout_width="99dp"
+        android:layout_height="82dp"
+        app:srcCompat="@drawable/favorit_bg"
+        tools:layout_editor_absoluteX="280dp"
+        tools:layout_editor_absoluteY="647dp" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:text="КАТЕГОРИЯ"
+        android:textColor="#FFFFFF"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="16dp" />
+
+    <TextView
+        android:id="@+id/text_nick"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Новости"
+        android:textAppearance="@style/TextAppearance.AppCompat.Display2"
+        android:textColor="#FF0101"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="61dp" />
+
+    <Button
+        android:id="@+id/news1"
+        style="@style/Widget.AppCompat.Button"
+        android:layout_width="149dp"
+        android:layout_height="177dp"
+        android:text="Новость #1"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="133dp" />
+
+    <Button
+        android:id="@+id/news2"
+        style="@style/Widget.AppCompat.Button"
+        android:layout_width="149dp"
+        android:layout_height="177dp"
+        android:text="Новость #2"
+        tools:layout_editor_absoluteX="246dp"
+        tools:layout_editor_absoluteY="383dp" />
+
+    <Button
+        android:id="@+id/news3"
+        style="@style/Widget.AppCompat.Button"
+        android:layout_width="149dp"
+        android:layout_height="177dp"
+        android:text="Новость #3"
+        tools:layout_editor_absoluteX="246dp"
+        tools:layout_editor_absoluteY="133dp" />
+
+    <Button
+        android:id="@+id/news4"
+        style="@style/Widget.AppCompat.Button"
+        android:layout_width="149dp"
+        android:layout_height="177dp"
+        android:text="Новость #4"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="383dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

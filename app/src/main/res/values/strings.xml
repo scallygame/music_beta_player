@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Music</string>
+    <string name="title_activity_image_view2">ImageView2</string>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">DUMMY\nCONTENT</string>
+</resources>
